@@ -1,1 +1,1 @@
-[rocm.docs.amd.com](https://rocm.docs.amd.com/projects/rdc/en/latest/)
+[RDC docs](https://rocm.docs.amd.com/projects/rdc/en/latest/)
