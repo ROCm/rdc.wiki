@@ -1,0 +1,1 @@
+RDC Documentation has migrated to [rocm.docs.amd.com](https://rocm.docs.amd.com/projects/rdc/en/latest/)
